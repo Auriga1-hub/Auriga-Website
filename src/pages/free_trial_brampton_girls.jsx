@@ -1,35 +1,24 @@
 /**
- * Brampton Girls Program Free Assessment — GoHighLevel embedded form.
+ * Brampton Girls Program Free Assessment — GoHighLevel booking widget.
  *
  * Migrated 2026-10-21 from the previous custom-coded form (Turnstile +
- * EmailJS / Google Sheets backend) to a native GHL inline form embed.
+ * EmailJS / Google Sheets backend) to a GHL booking widget.
  *
- * GHL form details (provided by site owner — do not change):
- *   Form name : Free Assessment - Brampton Girls
- *   Form ID   : 4woWIUNESEHxUDZc33Qs
- *   Embed URL : https://api.leadconnectorhq.com/widget/form/4woWIUNESEHxUDZc33Qs
+ * GHL booking URL (provided by site owner — do not change):
+ *   https://api.leadconnectorhq.com/widget/booking/Jn7CWDe8UIyohb4eo5gp
  *
  * The original implementation is preserved for rollback at:
  *   src/pages/legacy/free_trial_brampton_girls.legacy.jsx
  * Restore instructions:
  *   docs/ghl-migration/brampton-girls-free-assessment.md
  *
- * Technical adjustments made to the supplied embed code for React:
- *   1. HTML attributes converted to JSX equivalents (style object).
- *   2. The GHL loader script (form_embed.js) is injected once via useEffect
- *      instead of a JSX <script> tag, which would not execute reliably in an
- *      SPA. The script auto-resizes the iframe via postMessage.
- *   3. Initial iframe height set to the supplied data-height (1012px) instead
- *      of height:100%, because the parent card has no fixed height and 100%
- *      would collapse to the 150px default before the GHL script resizes it.
- *      All other embed attributes are copied verbatim from the supplied code
- *      (including the trailing space in data-form-name/title, as supplied).
+ * The GHL loader script is injected once via useEffect instead of a JSX
+ * <script> tag, which would not execute reliably in an SPA.
  */
 import { useEffect } from "react";
 import SEOHead from "../components/SEOHead";
 import "../css/trial.css";
 
-const GHL_FORM_ID = "4woWIUNESEHxUDZc33Qs";
 const GHL_EMBED_SCRIPT_SRC = "https://link.msgsndr.com/js/form_embed.js";
 
 function TrialBramptonGirls() {
@@ -80,26 +69,15 @@ function TrialBramptonGirls() {
               </div>
             </div>
 
-            {/* GHL EMBEDDED FORM — "Free Assessment - Brampton Girls" (ID: 4woWIUNESEHxUDZc33Qs) */}
+            {/* GHL BOOKING WIDGET */}
             <div className="ghl-embed-wrapper" style={{ width: "100%" }}>
               <iframe
-                src={`https://api.leadconnectorhq.com/widget/form/${GHL_FORM_ID}`}
-                style={{ width: "100%", height: "1012px", border: "none", borderRadius: "8px" }}
-                id={`inline-${GHL_FORM_ID}`}
-                data-layout="{'id':'INLINE'}"
-                data-trigger-type="alwaysShow"
-                data-trigger-value=""
-                data-activation-type="alwaysActivated"
-                data-activation-value=""
-                data-deactivation-type="neverDeactivate"
-                data-deactivation-value=""
-                data-form-name="Free Assessment - Brampton Girls "
-                data-height="1012"
-                data-layout-iframe-id={`inline-${GHL_FORM_ID}`}
-                data-form-id={GHL_FORM_ID}
-                data-cookie-consent="true"
-                data-cookie-consent-provider="auto"
-                title="Free Assessment - Brampton Girls "
+                src="https://api.leadconnectorhq.com/widget/booking/Jn7CWDe8UIyohb4eo5gp"
+                allow="payment"
+                style={{ width: "100%", border: "none", overflow: "hidden" }}
+                scrolling="no"
+                id="Jn7CWDe8UIyohb4eo5gp_1793800121131"
+                title="Brampton Girls Free Assessment Booking"
               ></iframe>
             </div>
           </div>

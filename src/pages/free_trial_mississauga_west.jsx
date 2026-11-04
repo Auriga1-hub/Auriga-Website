@@ -1,34 +1,24 @@
 /**
- * Mississauga West Free Assessment — GoHighLevel embedded form.
+ * Mississauga West Free Assessment — GoHighLevel group widget.
  *
  * Migrated 2026-10-21 from the previous custom-coded form (Turnstile +
- * EmailJS / Google Sheets backend) to a native GHL inline form embed.
+ * EmailJS / Google Sheets backend) to a GHL group widget.
  *
- * GHL form details (provided by site owner — do not change):
- *   Form name : Free Assessment - Mississauga West
- *   Form ID   : wmDR8dnbVD09AaeOcuxW
- *   Embed URL : https://api.leadconnectorhq.com/widget/form/wmDR8dnbVD09AaeOcuxW
+ * GHL group URL (provided by site owner — do not change):
+ *   https://api.leadconnectorhq.com/widget/group/nV4pOY6mZJXfduAS54L2
  *
  * The original implementation is preserved for rollback at:
  *   src/pages/legacy/free_trial_mississauga_west.legacy.jsx
  * Restore instructions:
  *   docs/ghl-migration/mississauga-west-free-assessment.md
  *
- * Technical adjustments made to the supplied embed code for React:
- *   1. HTML attributes converted to JSX equivalents (style object).
- *   2. The GHL loader script (form_embed.js) is injected once via useEffect
- *      instead of a JSX <script> tag, which would not execute reliably in an
- *      SPA. The script auto-resizes the iframe via postMessage.
- *   3. Initial iframe height set to the supplied data-height (1041px) instead
- *      of height:100%, because the parent card has no fixed height and 100%
- *      would collapse to the 150px default before the GHL script resizes it.
- *      All other embed attributes are copied verbatim from the supplied code.
+ * The GHL loader script is injected once via useEffect instead of a JSX
+ * <script> tag, which would not execute reliably in an SPA.
  */
 import { useEffect } from "react";
 import SEOHead from "../components/SEOHead";
 import "../css/trial.css";
 
-const GHL_FORM_ID = "wmDR8dnbVD09AaeOcuxW";
 const GHL_EMBED_SCRIPT_SRC = "https://link.msgsndr.com/js/form_embed.js";
 
 function TrialMississaugaWest() {
@@ -102,26 +92,15 @@ function TrialMississaugaWest() {
               </a>
             </div>
 
-            {/* GHL EMBEDDED FORM — "Free Assessment - Mississauga West" (ID: wmDR8dnbVD09AaeOcuxW) */}
+            {/* GHL GROUP WIDGET */}
             <div className="ghl-embed-wrapper" style={{ width: "100%" }}>
               <iframe
-                src={`https://api.leadconnectorhq.com/widget/form/${GHL_FORM_ID}`}
-                style={{ width: "100%", height: "1041px", border: "none", borderRadius: "8px" }}
-                id={`inline-${GHL_FORM_ID}`}
-                data-layout="{'id':'INLINE'}"
-                data-trigger-type="alwaysShow"
-                data-trigger-value=""
-                data-activation-type="alwaysActivated"
-                data-activation-value=""
-                data-deactivation-type="neverDeactivate"
-                data-deactivation-value=""
-                data-form-name="Free Assessment - Mississauga West"
-                data-height="1041"
-                data-layout-iframe-id={`inline-${GHL_FORM_ID}`}
-                data-form-id={GHL_FORM_ID}
-                data-cookie-consent="true"
-                data-cookie-consent-provider="auto"
-                title="Free Assessment - Mississauga West"
+                src="https://api.leadconnectorhq.com/widget/group/nV4pOY6mZJXfduAS54L2"
+                allow="payment"
+                style={{ width: "100%", border: "none", overflow: "hidden" }}
+                scrolling="no"
+                id="nV4pOY6mZJXfduAS54L2_1793800073797"
+                title="Mississauga West Free Assessment Booking"
               ></iframe>
             </div>
           </div>{/* end trial-card */}
