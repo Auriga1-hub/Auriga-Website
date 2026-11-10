@@ -7,6 +7,15 @@
 
 ---
 
+## Update: U12 and U9 bookings
+
+The tryout section also includes labeled U12 and U9 group-booking embeds, in addition to the existing tryout form. They share the existing GHL loader script.
+
+- U12: `https://api.leadconnectorhq.com/widget/group/HdXPAwWqnuEaof6sOhTD`
+- U9: `https://api.leadconnectorhq.com/widget/group/uhTimoLp5fUlCsBgoBDH`
+
+The sections below describe the original 2026-10-22 form migration.
+
 ## 1. What changed
 
 This form lives on a **static HTML page** (`public/programs/development-academy/index.html`), not a React component — the GHL embed code could therefore be pasted almost verbatim (no JSX conversion needed).
