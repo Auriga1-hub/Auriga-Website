@@ -151,7 +151,7 @@ function ContactLegacy() {
     <>
       <SEOHead
         title="Contact Auriga FC | Youth Soccer Registration Mississauga & Brampton"
-        description="Contact Auriga Football Club for youth soccer registration, program inquiries, or free assessment bookings. Call 647-978-6798 or email info@aurigafootballclub.com. Located in Mississauga, ON."
+        description="Contact Auriga Football Club for youth soccer registration, program inquiries, or free assessment bookings. Call 647-852-2050 or email info@aurigafootballclub.com. Located in Mississauga, ON."
         keywords="contact auriga fc, soccer registration mississauga, youth soccer inquiries, register kids soccer brampton, soccer club contact"
       />
       <StructuredData data={[localBusinessSchema, buildBreadcrumbSchema([{ name: "Home", path: "/" }, { name: "Contact", path: "/contact" }])]} />
@@ -192,7 +192,7 @@ function ContactLegacy() {
                   <div className="contact-detail-icon">📞</div>
                   <div className="contact-detail-body">
                     <span className="contact-detail-label">Phone</span>
-                    <a href="tel:6479786798" className="contact-detail-value" data-analytics-placement="contact_page">647-978-6798</a>
+                    <a href="tel:6478522050" className="contact-detail-value" data-analytics-placement="contact_page">647-852-2050</a>
                   </div>
                 </div>
 

@@ -101,7 +101,7 @@ function Footer() {
           <ul>
             <li>
               <span className="footer-icon">📞</span>
-              <a href="tel:6479786798" data-analytics-placement="footer">647-978-6798</a>
+              <a href="tel:6478522050" data-analytics-placement="footer">647-852-2050</a>
             </li>
             <li>
               <span className="footer-icon">✉</span>
