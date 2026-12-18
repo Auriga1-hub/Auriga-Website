@@ -159,7 +159,7 @@ function Home() {
             }}>
               Announcement
             </span>
-            Registration for Fall Programs begins on August 20
+            Registration for the Winter Program begins in the first week of December
           </p>
         </div>
       </div>

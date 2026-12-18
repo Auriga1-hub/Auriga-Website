@@ -32,6 +32,7 @@ function OurTeam() {
             {[
               { name: "Safwan", role: "President", image: "/images/Safwan - President.webp" },
               { name: "Syed", role: "Director", image: "/images/Syed - Director.webp" },
+              { name: "Sapna", role: "Managing Director", image: "/images/WhatsApp Image 2026-12-18 at 00.01.17.webp" },
               { name: "Peter", role: "2017-18 Development Coach", image: "/images/Peter - 2017-18 Development Coach.webp" },
               { name: "Ebenezer Appiah", role: "2014-15 Development Coach", image: "/images/Ebenezer Appiah - 2014-15 Development Coach.webp" },
               { name: "Zion", role: "Grassroots Coach", image: "/images/Zion - Grassroots Coach.webp" },
@@ -41,11 +42,10 @@ function OurTeam() {
               { name: "Melwyn", role: "Grassroots Coach", image: "/images/Melwyn - Grassroots Coach.webp" },
             ].map((coach) => (
               <div className="coach-card" key={coach.name}>
-                <img className="coach-photo" src={coach.image} alt={`${coach.name}, ${coach.role}`} />
+                <img className="coach-photo" src={coach.image} alt={coach.role ? `${coach.name}, ${coach.role}` : coach.name} />
                 <div className="coach-info-box">
                   <h3>{coach.name}</h3>
-                  <span className="coach-role">{coach.role}</span>
-                  <p>Coach biography coming soon.</p>
+                  {coach.role && <span className="coach-role">{coach.role}</span>}
                 </div>
               </div>
             ))}
