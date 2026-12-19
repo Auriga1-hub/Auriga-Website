@@ -32,7 +32,7 @@ function OurTeam() {
             {[
               { name: "Safwan", role: "President", image: "/images/Safwan - President.webp" },
               { name: "Syed", role: "Director", image: "/images/Syed - Director.webp" },
-              { name: "Sapna", role: "Managing Director", image: "/images/WhatsApp Image 2026-12-18 at 00.01.17.webp" },
+              { name: "Balkar Kaur", role: "Managing Director", image: "/images/WhatsApp Image 2026-12-18 at 00.01.17.webp" },
               { name: "Peter", role: "2017-18 Development Coach", image: "/images/Peter - 2017-18 Development Coach.webp" },
               { name: "Ebenezer Appiah", role: "2014-15 Development Coach", image: "/images/Ebenezer Appiah - 2014-15 Development Coach.webp" },
               { name: "Zion", role: "Grassroots Coach", image: "/images/Zion - Grassroots Coach.webp" },
